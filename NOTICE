@@ -1,0 +1,53 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+This project incorporates components from the projects listed below. The original copyright notices and licenses under which Arshiahr received such components are set forth below.
+
+================================================================================
+
+1. Next.js (MIT License)
+   Copyright (c) 2024 Vercel, Inc.
+   https://github.com/vercel/next.js
+
+2. React (MIT License)
+   Copyright (c) Meta Platforms, Inc. and affiliates.
+   https://github.com/facebook/react
+
+3. Tailwind CSS (MIT License)
+   Copyright (c) Tailwind Labs, Inc.
+   https://github.com/tailwindlabs/tailwindcss
+
+4. Radix UI (MIT License)
+   Copyright (c) 2022 WorkOS
+   https://github.com/radix-ui/primitives
+
+5. Framer Motion (MIT License)
+   Copyright (c) 2018 Framer B.V.
+   https://github.com/framer/motion
+
+6. Lucide Icons (ISC License)
+   Copyright (c) 2022 Lucide Contributors
+   https://github.com/lucide-icons/lucide
+
+7. Recharts (MIT License)
+   Copyright (c) 2015-2022 Recharts Group
+   https://github.com/recharts/recharts
+
+8. TanStack Table (MIT License)
+   Copyright (c) 2016 Tanner Linsley
+   https://github.com/TanStack/table
+
+9. Zustand (MIT License)
+   Copyright (c) 2019 Paul Henschel
+   https://github.com/pmndrs/zustand
+
+10. next-themes (MIT License)
+    Copyright (c) 2020 Paco Coursey
+    https://github.com/pacocoursey/next-themes
+
+================================================================================
+
+DISCLAIMER
+
+This software is an independent project and is not affiliated with, endorsed by, or sponsored by any company or brand mentioned in documentation or examples. All trademarks, service marks, trade names, and logos referenced are the property of their respective owners.
+
+The demo data, fictional company names, and example content used in this project are for demonstration purposes only and do not represent any real entities.
